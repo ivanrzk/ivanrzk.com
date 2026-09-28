@@ -16,7 +16,7 @@ Credly was added as a public validation source on 2026-09-02. The wallet shows F
 
 The previous site contained inconsistent dates and unsupported claims such as `50+ Projects Delivered`; the redesigned page removes those unsupported metrics.
 
-Credly badge states must not be flattened into a generic "certified" list. The future certifications section should show issuer and status, and should link to individual credential pages when those URLs are confirmed.
+Credly badge states must not be flattened into a generic claim that every credential is current. The later owner decision below governs public presentation: keep the older entries without expiry labels or dates. Link to individual credential pages only after their URLs are confirmed.
 
 ## LinkedIn Status
 
@@ -61,3 +61,11 @@ Added `cv.html` as the editable, print-ready CV source and generated `CV de Ivan
 ITIL V3 Foundation was removed from the public CV and website after source reconciliation found no corroborating public record or attached certificate. It can be re-added only after the original certificate is provided.
 
 The hero scroll cue was moved out of absolute positioning after responsive review showed it could overlap the primary contact CTA at certain scroll positions and viewport heights.
+
+## 2026-09-28 Website refresh
+
+The owner requested a more contemporary design in the blue color family, with a professional DevOps-inspired hero. The site now uses navy, cobalt, and ice blue, alternating dark and light surfaces, and an original local SVG pipeline illustration. The previous generic code-photo background is no longer used in the hero.
+
+The owner also requested that older credentials remain on the site without expiry labels or dates. The public section is framed as a career record and makes no blanket claim of current validity. Internal source notes continue to record known status and pending original certificates so future edits do not treat all entries as verified current credentials.
+
+The current portrait is retained. A more formal, owner-supplied portrait would strengthen the executive positioning; no replacement asset was introduced without a source.

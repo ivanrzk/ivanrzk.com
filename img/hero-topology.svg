@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <linearGradient id="flow" x1="500" y1="740" x2="1390" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5684DD" stop-opacity=".08"/>
+      <stop offset=".5" stop-color="#9DC3FF" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#5684DD" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0" cy="0" r="1" gradientTransform="translate(1070 390) rotate(90) scale(420 510)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5178CE" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#5178CE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="1070" cy="390" rx="510" ry="420" fill="url(#aura)"/>
+  <g stroke="#A9C7FF" stroke-opacity=".13">
+    <circle cx="1010" cy="430" r="302"/>
+    <circle cx="1010" cy="430" r="230" stroke-dasharray="3 11"/>
+    <circle cx="1010" cy="430" r="160"/>
+    <path d="M1010 0V900M560 430H1440"/>
+    <path d="M780 0V900M1240 0V900"/>
+  </g>
+  <g stroke="url(#flow)" stroke-width="2">
+    <path d="M580 302H760L828 370H1002L1070 302H1310"/>
+    <path d="M580 625H720L815 530H1020L1118 628H1370"/>
+    <path d="M760 302V480L815 530"/>
+    <path d="M1070 302V455L1020 530"/>
+    <path d="M1002 370V470L1020 530"/>
+  </g>
+  <g fill="#172849" stroke="#A9C7FF" stroke-opacity=".65" stroke-width="2">
+    <rect x="745" y="287" width="30" height="30" rx="4"/>
+    <rect x="987" y="355" width="30" height="30" rx="4"/>
+    <rect x="1055" y="287" width="30" height="30" rx="4"/>
+    <rect x="800" y="515" width="30" height="30" rx="4"/>
+    <rect x="1005" y="515" width="30" height="30" rx="4"/>
+    <rect x="1103" y="613" width="30" height="30" rx="4"/>
+  </g>
+  <g fill="#A9C7FF">
+    <circle cx="760" cy="302" r="4"/>
+    <circle cx="1002" cy="370" r="4"/>
+    <circle cx="1070" cy="302" r="4"/>
+    <circle cx="815" cy="530" r="4"/>
+    <circle cx="1020" cy="530" r="4"/>
+    <circle cx="1118" cy="628" r="4"/>
+  </g>
+  <g fill="#A9C7FF" fill-opacity=".5" font-family="Arial, sans-serif" font-size="11" letter-spacing="3">
+    <text x="730" y="267">SOURCE</text>
+    <text x="970" y="335">BUILD</text>
+    <text x="1040" y="267">SECURE</text>
+    <text x="785" y="576">DEPLOY</text>
+    <text x="990" y="576">OBSERVE</text>
+  </g>
+  <g stroke="#A9C7FF" stroke-opacity=".28">
+    <path d="M460 735H630M1250 145H1385"/>
+    <path d="M630 729V741M1250 139V151"/>
+  </g>
+</svg>

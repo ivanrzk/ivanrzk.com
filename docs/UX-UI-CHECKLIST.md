@@ -12,12 +12,13 @@
 - [ ] Keyboard focus remains visible and usable.
 - [ ] Reduced-motion preference is respected.
 - [ ] Images have useful alt text and stable dimensions.
-- [ ] No horizontal overflow.
+- [ ] No horizontal overflow at 320px, 390px, 768px, and desktop widths.
 
 ## Manual Review
 
 - [ ] Hero communicates role and value within the first viewport.
-- [ ] Information hierarchy is scannable at 390px, 768px, and 1440px.
+- [ ] Information hierarchy is scannable at 320px, 390px, 768px, and 1440px.
+- [ ] The hero pipeline artwork stays behind readable copy at each width.
 - [ ] Copy is concise, professional, and supported by a source.
 - [ ] Text never collides with controls or media.
 - [ ] Contrast is readable across the dark theme surfaces and accents.

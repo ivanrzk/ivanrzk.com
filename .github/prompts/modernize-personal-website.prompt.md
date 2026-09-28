@@ -20,8 +20,8 @@ Requirements:
 2. Identify unsupported claims, missing assets, broken links, and responsive or accessibility risks.
 3. Keep the existing architecture unless a migration is explicitly justified.
 4. Implement a coherent responsive UX/UI improvement with semantic HTML, accessible interaction, SEO, and performance in mind.
-5. Add or update focused smoke tests for the changed behavior.
-6. Validate at desktop, tablet, and mobile sizes, including keyboard and reduced motion.
+5. Run focused checks for changed behavior; add a test only when it checks a meaningful risk.
+6. Validate at desktop, tablet, and mobile sizes down to 320px, including keyboard and reduced motion. Separate browser results from source review.
 7. Update `README.md` in the same batch, plus `CHANGELOG.md` and `ADDENDUM.md` when applicable.
 
 Return:

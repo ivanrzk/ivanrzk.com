@@ -20,7 +20,7 @@ user-invocable: true
 4. Define a concise visual direction that matches the audience and existing system.
 5. Implement the smallest coherent batch in the current stack.
 6. Run a focused executable check before expanding the change.
-7. Test desktop, tablet, and mobile states, including keyboard and reduced motion.
+7. Test desktop, tablet, and mobile states down to 320px, including keyboard and reduced motion. State clearly when a browser test was unavailable.
 8. Update `README.md` with current commands and structure.
 9. Record shipped work in `CHANGELOG.md` and sources or decisions in `ADDENDUM.md`.
 
@@ -31,6 +31,7 @@ user-invocable: true
 - Stable media dimensions and useful alt text.
 - Real links and no placeholder CTAs.
 - No unsupported professional claims.
+- Follow the owner's requested presentation of credentials without implying that older credentials are current.
 - Calm motion with a reduced-motion path.
 - No arbitrary external assets without licensing evidence.
 

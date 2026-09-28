@@ -4,6 +4,19 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### 2026-09-28 website and agent refresh
+
+- Reworked the site into a navy, cobalt, and ice-blue editorial design with clearer first-screen positioning and stronger contact paths.
+- Added an original SVG DevOps pipeline background to the hero and removed the generic code-photo backdrop from the page.
+- Refined the 320px-to-desktop layout, mobile menu behavior, keyboard Escape handling, and native anchor navigation.
+- Kept all previously displayed older credentials in the public list without expiry labels or credential dates, following the owner's preference. Replaced repeated wallet links with one accurate public Credly link.
+- Updated the website modernizer and LinkedIn reviewer agents, responsive-site skill, and modernization prompt to clarify source handling, browser availability, and mobile validation.
+- Updated project documentation for the visual direction and credential presentation.
+
+### Validation note
+
+- `git diff --check`, local asset paths, and SVG parsing were checked. Edge headless launched but produced no screenshot or DOM output in this environment, so visual viewport checks remain to be completed in an interactive browser.
+
 ### Added
 
 - Added project planning and source documentation under `docs/`.
