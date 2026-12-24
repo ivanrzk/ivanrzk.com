@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Publication candidate
+
+- Use “Security belongs in the way we build.” on the home page and in the social card.
+- Include Rosario’s UTC offset next to the local clock and invite readers to discuss a concrete decision by email.
+
 ### Guided reading and discovery
 
 - Added the IR favicon, large social preview, canonical CV URL, sitemap and profile metadata.

@@ -86,3 +86,9 @@ The technical references are the [OWASP DevSecOps Guideline](https://owasp.org/p
 ## Guided reading and search
 
 Only the monogram and 1200 × 630 social artwork were reused from the alternate design. The visible profile text, original portrait and downloadable resume are unchanged. The Person record describes the existing public role at Miracle Devs. Credentials are intentionally omitted from structured claims. The preview remains local.
+
+## Selected headline and local clock
+
+The owner chose option B. The home page and 1200 × 630 social card use the same sentence. The contact invitation focuses on a second opinion about security or architecture. The clock uses America/Argentina/Cordoba for the time and the offset, independent of the visitor’s time zone. The HTML time value stays in HH:mm format. Browsers without shortOffset support retain the time alone.
+
+The public archive contains the two pages, selected CSS and JavaScript, fonts and licenses, current PDF, portrait, monogram, social image, robots file and sitemap. Do not publish the working directory. Local checks cover clock behavior across midnight, internal links, structured data, local responses and the social card dimensions. The final interactive layout needs a visual check. LinkedIn returned HTTP 999 to the automated profile request. Verify the profile manually and the card after deployment.

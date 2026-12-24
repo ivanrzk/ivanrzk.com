@@ -32,7 +32,7 @@ nav{height:80px}
 .location,.base,.label,article time,footer{font:500 12px/1.5 var(--mono);letter-spacing:.075em}
 .location,.label{text-transform:uppercase}
 .location{gap:10px;color:#dad9d6}
-.location time:not(:empty){border-left:1px solid #ffffff4d;padding-left:14px;margin-left:4px;color:var(--muted)}
+.location time:not(:empty){white-space:nowrap;border-left:1px solid #ffffff4d;padding-left:14px;margin-left:4px;color:var(--muted)}
 h2{font:400 min(5.5vw,80px)/1.09 Anton,Impact,sans-serif;letter-spacing:-.017em;text-transform:uppercase}
 h1{margin:30px 0 34px;font-size:min(6.25vw,94px);font-weight:800;line-height:1.08;letter-spacing:-.065em}
 h1 em{font:italic 1.1em/1 Georgia,"Times New Roman",serif;letter-spacing:-.045em;color:var(--mint)}
@@ -118,7 +118,7 @@ article strong{display:block;margin-top:10px;font-weight:550;font-size:15px}
 .credential-row span+span{color:var(--muted);font:14px/1.6 var(--mono)}
 #contact{background:linear-gradient(106deg,#101317 45%,#152126)}
 #contact h2{margin-bottom:24px}
-#contact .record{margin:0 0 12px;max-width:62ch}
+#contact .record{margin:0 0 12px;max-width:62ch;text-wrap:balance}
 .email{font-weight:600;font-size:clamp(21px,5vw,72px);letter-spacing:-.045em}
 .email:hover,.record a:hover{color:var(--mint)}
 .social{margin-top:35px}
@@ -175,6 +175,8 @@ footer{padding:32px 0;color:var(--muted)}
     footer{font-size:10px;letter-spacing:0}
 }
 @media(max-width:369px){
+    .location{gap:7px;letter-spacing:.04em}
+    .location time:not(:empty){margin-left:0;padding-left:8px}
     .actions{gap:12px}
     .actions a,.actions .primary{font-size:12px;gap:5px}
     .actions .primary{padding:0 11px}

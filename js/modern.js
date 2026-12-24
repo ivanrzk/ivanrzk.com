@@ -36,12 +36,20 @@
     });
 
     const clock = document.getElementById('clock');
-    const localTime = new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'America/Argentina/Cordoba', hour: '2-digit', minute: '2-digit'
-    });
+    const rosario = { timeZone: 'America/Argentina/Cordoba', hour: '2-digit', minute: '2-digit' };
+    let localTime;
+    try {
+        localTime = new Intl.DateTimeFormat('en-GB', { ...rosario, timeZoneName: 'shortOffset' });
+    } catch {
+        // Older WebViews still get the local time if shortOffset is unsupported.
+        localTime = new Intl.DateTimeFormat('en-GB', rosario);
+    }
     function refreshTime() {
-        clock.textContent = localTime.format(new Date());
-        clock.dateTime = clock.textContent;
+        const parts = Object.fromEntries(localTime.formatToParts(new Date()).map(p => [p.type, p.value]));
+        const time = parts.hour + ':' + parts.minute;
+        const offset = parts.timeZoneName?.replace('GMT', 'UTC').replace('-', '\u2212');
+        clock.dateTime = time;
+        clock.textContent = offset ? time + ' ' + offset : time;
     }
     refreshTime();
     setInterval(refreshTime, 15000);
