@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Security and governance revision
+
+- Restored the current-role introduction and original position descriptions.
+- Replaced the red backdrop with subdued SVG routes and a pause control.
+- Added five illustrated examples covering release controls, authorization, risk treatment, AI oversight and network recovery.
+
 ### Local portrait proposal
 
 - Replaced the slogan with the owner’s name and a first-person introduction.

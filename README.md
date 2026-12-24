@@ -8,7 +8,7 @@ Static personal website for Ivan Raczkowski, focused on security leadership, Dev
 - `css/modern.css` — visual system and responsive layout.
 - `js/modern.js` — navigation, Rosario local time and interactive diagrams.
 - `img/profile-optimized.jpg` — portrait.
-- `img/grain.svg` — subtle portrait texture. Fonts and OFL licenses are in `fonts/`.
+- `fonts/` — locally served fonts and their OFL licenses.
 - `cv.html` and `css/cv.css` — printable CV.
 - `CV de Ivan Raczkowski - actualizado.pdf` — downloadable CV linked from the site.
 - `.github/agents/`, `.github/skills/`, and `.github/prompts/` — reusable website and public-profile review guidance.
@@ -17,7 +17,7 @@ No build step or JavaScript framework is required. Serve the repository with any
 
 ## Design and content
 
-This local proposal uses a black canvas, a red portrait backdrop and locally hosted type. Open `index.html` directly. Run `node --check js/modern.js` and `git diff --check` before sharing. The diagrams are conceptual illustrations, independent of any live network.
+This local proposal uses a graphite canvas, a framed color portrait and locally hosted type. Open `index.html` directly. Run `node --check js/modern.js` and `git diff --check` before sharing. The SVG background depicts no live network. Use Pause motion to stop its animation. It also stops off screen and respects reduced motion. Each expertise topic pairs the text with a process diagram, placed inline on small screens.
 
 The site keeps older credentials in the public list without expiry labels or dates, as requested by the owner. The heading describes the list as a career record; it does not claim that every item is current. Source status remains in `docs/CONTENT-SOURCES.md` and `ADDENDUM.md`. Individual credential links are omitted because their exact URLs have not been confirmed; the Credly wallet is linked once.
 

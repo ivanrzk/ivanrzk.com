@@ -72,6 +72,12 @@ The current portrait is retained. A more formal, owner-supplied portrait would s
 
 ## Portrait proposal
 
-The existing CV summary and public profile support the English copy. The security review is an illustrative question, not a disclosed incident. The original 300 by 400 portrait remains intact. A CSS silhouette follows this particular photo and should be revised if the source changes. The emblem is an original vector monogram. Fonts are Latin WOFF2 files from Google Fonts (Anton, IBM Plex Mono and Manrope), with corresponding SIL Open Font Licenses in fonts/. Rosario time uses the Cordoba time zone.
+The existing CV summary and public profile support the English copy. The security review is an illustrative question, not a disclosed incident. The original 300 by 400 portrait remains intact. A thin frame holds the color portrait with a small vertical crop. The image file remains unchanged. The emblem is an original vector monogram. Fonts are Latin WOFF2 files from Google Fonts (Anton, IBM Plex Mono and Manrope), with corresponding SIL Open Font Licenses in fonts/. Rosario time uses the Cordoba time zone.
 
 Keep this proposal separate from production until editorial approval. The printable resume and the downloadable PDF are unchanged.
+
+## Security and governance revision
+
+The job descriptions and lead sentence come from the main site. The platform work and ISO 27001 responsibilities come from the local CV summary. The example pipeline illustrates a proposed design. The AI scenario reflects ISO 42001 fundamentals training and does not assert deployment of a refund agent or organizational certification.
+
+The technical references are the [OWASP DevSecOps Guideline](https://owasp.org/projects/devsecops-guideline?tab=main), [ISO 27001 guidance](https://www.iso.org/publication/PUB100484.html) and [OWASP guidance on excessive agency](https://genai.owasp.org/llm2026/llm032026-excessive-agency/). The portfolio uses no private topology or telemetry.
