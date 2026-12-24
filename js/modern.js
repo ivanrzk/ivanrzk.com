@@ -56,12 +56,6 @@
     document.addEventListener('visibilitychange', refreshTime);
 
     const hero = document.getElementById('home');
-    const motion = hero.querySelector('.motion');
-    motion.hidden = false;
-    motion.addEventListener('click', () => {
-        const paused = hero.classList.toggle('paused');
-        motion.querySelector('span').textContent = paused ? 'Play motion' : 'Pause motion';
-    });
     if ('IntersectionObserver' in window) {
         new IntersectionObserver(([entry]) => {
             hero.classList.toggle('offscreen', !entry.isIntersecting);
@@ -116,7 +110,7 @@
         // Only reveal content if its heading is still in the reading area.
         const revealFrom = top - 25;
         previousY = scrollY;
-        const manual = reduced.matches || hero.classList.contains('paused');
+        const manual = reduced.matches;
         const bounds = group.getBoundingClientRect();
         if (bounds.bottom <= top || bounds.top >= innerHeight) pinned = null;
         if (bounds.bottom > top && bounds.top < innerHeight) {
@@ -164,8 +158,7 @@
         destination = hash;
         if (hash === '#contact') bypassTraining = true;
         if (hash === '#credentials') bypassTraining = false;
-        if (hash === '#credentials' && !touched.has(training) && !reduced.matches &&
-            !hero.classList.contains('paused')) training.open = true;
+        if (hash === '#credentials' && !touched.has(training) && !reduced.matches) training.open = true;
         clearTimeout(finishTimer);
         finishTimer = setTimeout(finishJump, 900);
     }
@@ -184,7 +177,6 @@
     }, { passive: true });
     window.addEventListener('resize', schedule);
     window.addEventListener('pageshow', schedule);
-    motion.addEventListener('click', schedule);
     reduced.addEventListener('change', schedule);
     window.addEventListener('hashchange', () => jumpTo(location.hash));
     if (location.hash) jumpTo(location.hash);

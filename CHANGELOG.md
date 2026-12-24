@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- Remove the motion toggle while preserving automatic reading, offscreen suspension and system motion preferences.
+
 ### Publication candidate
 
 - Use “Security belongs in the way we build.” on the home page and in the social card.

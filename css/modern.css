@@ -17,7 +17,7 @@ h1,h2,h3,p,figure{margin:0}
 .skip:focus{top:1em}
 header{position:sticky;top:0;z-index:5;background:#080a0df5;border-bottom:1px solid var(--line)}
 nav,.brand,#site-menu,.cv,.actions,.actions a,.base,.base div,footer,.location,.social{display:flex;align-items:center}
-nav,.base,footer{justify-content:space-between}
+nav,footer{justify-content:space-between}
 nav{height:80px}
 .brand{font:500 17px var(--mono);letter-spacing:-.6px;gap:13px}
 #site-menu{gap:clamp(20px,2.55vw,44px);font-size:14px;font-weight:650}
@@ -47,7 +47,7 @@ h1 em{font:italic 1.1em/1 Georgia,"Times New Roman",serif;letter-spacing:-.045em
 .actions .primary{background:var(--fg);color:var(--bg);padding:0 21px;gap:22px;transition:background .2s}
 .actions .primary:hover{background:var(--mint)}
 .actions .primary:hover span{transform:translate(2px,-2px)}
-.base{position:absolute;bottom:0;width:100%;border-top:1px solid var(--line);height:71px;color:#c0bfc1;letter-spacing:.04em}
+.base{justify-content:flex-end;position:absolute;bottom:0;width:100%;border-top:1px solid var(--line);height:71px;color:#c0bfc1;letter-spacing:.04em}
 .base div,.social{gap:28px}
 .art{position:absolute;right:4%;top:calc(50% - 28px);width:33%;max-width:386px;aspect-ratio:4/5;transform:translateY(-50%);pointer-events:none;z-index:-1}
 .portrait{position:absolute;inset:0;padding:7px;background:#101317;border:1px solid #46515b;border-radius:12px;box-shadow:0 16px 55px #0006}
@@ -71,12 +71,7 @@ h1 em{font:italic 1.1em/1 Georgia,"Times New Roman",serif;letter-spacing:-.045em
 .hops path:nth-child(3){animation-delay:-3s;animation-direction:reverse}
 @keyframes glow{from{opacity:.34}to{opacity:1}}
 @keyframes connect{from{stroke-dashoffset:6}to{stroke-dashoffset:-112}}
-.motion{font:500 11px var(--mono);background:none;border:0;color:var(--muted);padding:12px 0;display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.07em}
-.motion i{height:10px;width:8px;border-inline:2px solid var(--mint)}
-.motion:hover{color:var(--fg)}
-.motion[hidden]{display:none}
-.paused .motion i{height:0;width:0;border:5px solid transparent;border-left:8px solid var(--mint);border-right:0}
-.paused .network *,.offscreen .network *{animation-play-state:paused!important}
+.offscreen .network *{animation-play-state:paused!important}
 .chapter{border-top:1px solid var(--line);padding:clamp(65px,7vw,116px) 0}
 .label{letter-spacing:.13em;font-size:13px}
 h2{font-size:clamp(48px,5.5vw,80px);margin:22px 0 46px;line-height:1.09}
@@ -164,7 +159,6 @@ footer{padding:32px 0;color:var(--muted)}
     .topics{padding-right:0;min-height:0}
     .schematic{position:static;width:100%;margin-bottom:22px}
     .network{width:170%;left:-64%;height:63%;opacity:.8;mask-image:linear-gradient(black 55%,transparent)}
-    .motion{font-size:10px;gap:7px}
     h2{font-size:clamp(38px,10vw,60px);margin:18px 0 32px}
     .topics p,article p,.record,.credential-row{font-size:15px}
     article{display:block;padding:26px 0}
@@ -180,12 +174,11 @@ footer{padding:32px 0;color:var(--muted)}
     .actions{gap:12px}
     .actions a,.actions .primary{font-size:12px;gap:5px}
     .actions .primary{padding:0 11px}
-    .motion{letter-spacing:0;font-size:9px}
     .base div{gap:10px}
 }
 @media(prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
-    .motion,.hops{display:none}
+    .hops{display:none}
     *,*:before,*:after{animation:none!important;transition:none!important}
 }
 
@@ -212,5 +205,3 @@ footer{padding:32px 0;color:var(--muted)}
     .credential-row:nth-child(n+4){animation-delay:135ms}
 }
 @keyframes read-in{from{opacity:.35;transform:translateY(7px)}}
-body:has(#home.paused) :is(.guided,.credentials) *,
-body:has(#home.paused) .schematic li:after{animation:none!important}

@@ -17,7 +17,7 @@ No build step or JavaScript framework is required. For a private local review, s
 
 ## Design and content
 
-This local proposal uses a graphite canvas, a framed color portrait and locally hosted type. Open `index.html` directly. Run `node --check js/modern.js` and `git diff --check` before sharing. The SVG background depicts no live network. Use Pause motion to stop its animation. It also stops off screen and respects reduced motion. Each expertise topic pairs the text with a process diagram, placed inline on small screens.
+This local proposal uses a graphite canvas, a framed color portrait and locally hosted type. Open `index.html` directly. Run `node --check js/modern.js` and `git diff --check` before sharing. The SVG background depicts no live network. The animation runs by default, stops off screen and respects reduced motion. Each expertise topic pairs the text with a process diagram, placed inline on small screens.
 
 The site keeps older credentials in the public list without expiry labels or dates, as requested by the owner. The heading describes the list as a career record; it does not claim that every item is current. Source status remains in `docs/CONTENT-SOURCES.md` and `ADDENDUM.md`. Individual credential links are omitted because their exact URLs have not been confirmed; the Credly wallet is linked once.
 
@@ -35,7 +35,7 @@ See [content sources](docs/CONTENT-SOURCES.md), [UX/UI checklist](docs/UX-UI-CHE
 
 ## Navigation and search
 
-As the reader scrolls down, the expertise disclosures open in place. Desktop uses a sticky diagram, mobile keeps each diagram inline. Explicit choices last for the page visit. Pause motion and reduced motion disable further automatic opening. The original disclosures work without JavaScript.
+As the reader scrolls down, the expertise disclosures open in place. Desktop uses a sticky diagram, mobile keeps each diagram inline. Explicit choices last for the page visit. The system setting for reduced motion disables automatic opening. The original disclosures work without JavaScript.
 
 Serve the home page and printable CV with img/ir.svg, img/share.png, robots.txt and sitemap.xml. The sitemap lists both canonical pages. The origin robots file only advertises the sitemap. Preserve existing edge policies. After publishing, verify public responses and preview https://ivanrzk.com/ in LinkedIn Post Inspector. Local verification cannot establish a public crawler cache refresh.
 
