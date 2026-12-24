@@ -1,4 +1,7 @@
 (() => {
+    const [openText, closeText, menuText, closeLabel] = document.documentElement.lang === 'es'
+        ? ['Abrir menú', 'Cerrar menú', 'Menú', 'Cerrar']
+        : ['Open menu', 'Close menu', 'Menu', 'Close'];
     const menu = document.querySelector('[data-menu]');
     const menuToggle = document.querySelector('[data-menu-toggle]');
     const menuLabel = menuToggle?.querySelector('.menu-label');
@@ -6,16 +9,16 @@
     const closeMenu = (restoreFocus = false) => {
         menu?.classList.remove('open');
         menuToggle?.setAttribute('aria-expanded', 'false');
-        menuToggle?.setAttribute('aria-label', 'Open menu');
-        if (menuLabel) menuLabel.textContent = 'Menu';
+        menuToggle?.setAttribute('aria-label', openText);
+        if (menuLabel) menuLabel.textContent = menuText;
         if (restoreFocus) menuToggle?.focus();
     };
 
     menuToggle?.addEventListener('click', () => {
         const isOpen = menu?.classList.toggle('open') ?? false;
         menuToggle.setAttribute('aria-expanded', String(isOpen));
-        menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
-        if (menuLabel) menuLabel.textContent = isOpen ? 'Close' : 'Menu';
+        menuToggle.setAttribute('aria-label', isOpen ? closeText : openText);
+        if (menuLabel) menuLabel.textContent = isOpen ? closeLabel : menuText;
     });
 
     menu?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => closeMenu()));

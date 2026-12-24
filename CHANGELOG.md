@@ -105,3 +105,7 @@ All notable changes to this project are documented here.
 ### Pending
 
 - Desktop/tablet visual review, automated UI smoke test, and Lighthouse/accessibility review.
+
+## Bilingual profile refresh
+
+Added Spanish navigation and content, project examples, speaking history and a revised two-page English CV. Updated the sitemap and public archive list.

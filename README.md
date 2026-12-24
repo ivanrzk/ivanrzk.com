@@ -1,6 +1,6 @@
 # Ivan Raczkowski — Personal Website
 
-Static personal website for Ivan Raczkowski, focused on security leadership, DevOps, resilient infrastructure, and professional experience. The public site is in English.
+Static personal website for Ivan Raczkowski, focused on security leadership, DevOps, resilient infrastructure, and professional experience. English is the default. Keep the Spanish translation in es.html in sync with index.html.
 
 ## Structure
 
@@ -10,7 +10,7 @@ Static personal website for Ivan Raczkowski, focused on security leadership, Dev
 - `img/profile-optimized.jpg` — portrait.
 - `fonts/` — locally served fonts and their OFL licenses.
 - `cv.html` and `css/cv.css` — printable CV.
-- `CV de Ivan Raczkowski - actualizado.pdf` — downloadable CV linked from the site.
+- `Ivan-Raczkowski-CV.pdf` — downloadable CV linked from the site.
 - `.github/agents/`, `.github/skills/`, and `.github/prompts/` — reusable website and public-profile review guidance.
 
 No build step or JavaScript framework is required. For a private local review, serve the public files on localhost, or open `index.html` locally for a quick review. Check the site at 320px, 390px, 768px, and desktop widths before publishing.
@@ -37,12 +37,12 @@ See [content sources](docs/CONTENT-SOURCES.md), [UX/UI checklist](docs/UX-UI-CHE
 
 As the reader scrolls down, the expertise disclosures open in place. Desktop uses a sticky diagram, mobile keeps each diagram inline. Explicit choices last for the page visit. The system setting for reduced motion disables automatic opening. The original disclosures work without JavaScript.
 
-Serve the home page and printable CV with img/ir.svg, img/share.png, robots.txt and sitemap.xml. The sitemap lists both canonical pages. The origin robots file only advertises the sitemap. Preserve existing edge policies. After publishing, verify public responses and preview https://ivanrzk.com/ in LinkedIn Post Inspector. Local verification cannot establish a public crawler cache refresh.
+Serve the home page and printable CV with img/ir.svg, img/share.png, robots.txt and sitemap.xml. The sitemap lists all three canonical pages. The origin robots file only advertises the sitemap. Preserve existing edge policies. After publishing, verify public responses and preview https://ivanrzk.com/ in LinkedIn Post Inspector. Local verification cannot establish a public crawler cache refresh.
 
 ## Public archive
 
 Package only the public files from the approved commit. Keep the archive outside the repository.
 
 ```sh
-git archive -o ../ivanrzk-public.zip HEAD -- index.html cv.html css/modern.css css/cv.css js/modern.js fonts/anton.woff2 fonts/anton-OFL.txt fonts/manrope.woff2 fonts/manrope-OFL.txt fonts/ibmplexmono.woff2 fonts/ibmplexmono-OFL.txt img/ir.svg img/share.png img/profile-optimized.jpg robots.txt sitemap.xml "CV de Ivan Raczkowski - actualizado.pdf"
+git archive -o ../ivanrzk-public.zip HEAD -- index.html es.html cv.html css/modern.css css/cv.css js/modern.js fonts/anton.woff2 fonts/anton-OFL.txt fonts/manrope.woff2 fonts/manrope-OFL.txt fonts/ibmplexmono.woff2 fonts/ibmplexmono-OFL.txt img/ir.svg img/share.png img/profile-optimized.jpg robots.txt sitemap.xml "Ivan-Raczkowski-CV.pdf"
 ```

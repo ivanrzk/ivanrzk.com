@@ -1,5 +1,5 @@
 @page { size: A4; margin: 14mm 16mm; }
-:root { --ink: #102a43; --muted: #486581; --line: #c9d8d4; --accent: #d9573f; --teal: #087f8c; --paper: #fff; --display: "Space Grotesk", sans-serif; --body: "DM Sans", sans-serif; }
+:root { --ink: #102a43; --muted: #486581; --line: #c9d8d4; --accent: #d9573f; --teal: #087f8c; --paper: #fff; --display: Manrope, sans-serif; --body: Manrope, sans-serif; }
 * { box-sizing: border-box; }
 body { margin: 0; color: var(--ink); background: #e8f0ed; font: 10.5pt/1.45 var(--body); }
 a { color: var(--teal); }
@@ -26,5 +26,11 @@ h3 { font-size: 11pt; }
 .compact-list { margin: 0; padding-left: 1.1rem; }
 .compact-list li { margin: .22rem 0; }
 .cv-footer { margin-top: 1.5rem; padding-top: .65rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 8.5pt; }
-@media (max-width: 700px) { body { background: var(--paper); } .cv-toolbar { margin: 0; } .cv-page { width: 100%; margin: 0; padding: 2rem 1.25rem; box-shadow: none; } .cv-header, .role-heading { display: block; } .contact-block { margin-top: 1rem; text-align: left; } .role-heading span { display: block; margin-top: .25rem; } .cv-columns { grid-template-columns: 1fr; gap: 0; } }
+@media screen and (max-width: 700px) { body { background: var(--paper); } .cv-toolbar { margin: 0; } .cv-page { width: 100%; margin: 0; padding: 2rem 1.25rem; box-shadow: none; } .cv-header, .role-heading { display: block; } .contact-block { margin-top: 1rem; text-align: left; } .role-heading span { display: block; margin-top: .25rem; } .cv-columns { grid-template-columns: 1fr; gap: 0; } }
 @media print { body { background: #fff; } .cv-toolbar { display: none; } .cv-page { width: auto; min-height: 0; margin: 0; padding: 0; box-shadow: none; } a { color: inherit; text-decoration: none; } .cv-section { break-inside: avoid; } .role { break-inside: avoid; } }
+@font-face { font-family: Manrope; src: url(../fonts/manrope.woff2) format("woff2"); font-weight: 400 800; font-display: swap; }
+@media print {
+    body { font-size: 10pt; }
+    .cv-columns { break-before: page; }
+    .role-heading span { white-space: normal; text-align: right; }
+}

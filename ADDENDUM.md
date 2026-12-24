@@ -92,3 +92,7 @@ Only the monogram and 1200 × 630 social artwork were reused from the alternate 
 The owner chose option B. The home page and 1200 × 630 social card use the same sentence. The contact invitation focuses on a second opinion about security or architecture. The clock uses America/Argentina/Cordoba for the time and the offset, independent of the visitor’s time zone. The HTML time value stays in HH:mm format. Browsers without shortOffset support retain the time alone.
 
 The public archive contains the two pages, selected CSS and JavaScript, fonts and licenses, current PDF, portrait, monogram, social image, robots file and sitemap. Do not publish the working directory. Local checks cover clock behavior across midnight, internal links, structured data, local responses and the social card dimensions. The final interactive layout needs a visual check. LinkedIn returned HTTP 999 to the automated profile request. Verify the profile manually and the card after deployment.
+
+## Profile source notes
+
+The owner’s LinkedIn export supplies the Cetcom role, 2021 Miracle Devs start, 2022 leadership transition and 2026 teaching end year. Confirm the teaching date before publishing. University attendance is listed as studies. The MikroTik Argentina 2018 agenda confirms the talk. Local Chromium checks covered five widths and reduced motion. Live deployment, crawler caches and external account links were not tested.
