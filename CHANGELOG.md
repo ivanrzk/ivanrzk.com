@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Local portrait proposal
+
+- Replaced the slogan with the owner’s name and a first-person introduction.
+- Added interactive technical diagrams, a local clock and an expandable career credential record.
+- Added local fonts and reduced-motion styles.
+
 ### 2026-09-28 website and agent refresh
 
 - Reworked the site into a navy, cobalt, and ice-blue editorial design with clearer first-screen positioning and stronger contact paths.

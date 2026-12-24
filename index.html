@@ -3,20 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#151f38">
+    <meta name="theme-color" content="#0c0d0f">
     <meta name="description" content="Ivan Raczkowski is a Security Lead and Head of DevOps connecting security governance with resilient cloud platforms and delivery teams.">
     <link rel="canonical" href="https://ivanrzk.com/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Ivan Raczkowski | Security &amp; DevOps Leadership">
-    <meta property="og:description" content="Security governance, resilient cloud platforms, and the teams that put them into practice.">
+    <meta property="og:description" content="Ivan Raczkowski leads DevOps and security at Miracle Devs in Rosario, Argentina.">
     <meta property="og:url" content="https://ivanrzk.com/">
     <meta property="og:image" content="https://ivanrzk.com/img/profile-optimized.jpg">
     <meta name="twitter:card" content="summary">
     <title>Ivan Raczkowski | Security &amp; DevOps Leadership</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/modern.css?v=20260928">
+    <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/modern.css?v=portrait1">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -36,67 +34,106 @@
     </script>
 </head>
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header" data-header>
-        <nav class="nav-shell" aria-label="Primary navigation">
-            <a class="brand" href="#home" aria-label="Ivan Raczkowski, back to top"><span class="brand-mark">IR<span>.</span></span><span class="brand-name">Ivan Raczkowski</span></a>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header data-header>
+        <nav class="wrap" aria-label="Primary">
+            <a class="brand" href="#home" aria-label="Ivan Raczkowski, home">
+                <svg width="43" height="32" viewBox="0 0 43 32" fill="currentColor" aria-hidden="true"><path d="M7 2h7L8 30H1zm11 0h15c12 0 10 16 1 19l5 9h-9l-6-14h6c4 0 5-7 1-7h-7l-5 21h-7z"/></svg>
+                ivanrzk.com
+            </a>
             <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
-                <span class="menu-label">Menu</span><span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+                <span class="menu-label">Menu</span><span class="hamburger"></span>
             </button>
-            <div class="site-menu" id="site-menu" data-menu>
-                <a href="#about">About</a>
-                <a href="#focus">Expertise</a>
-                <a href="#credentials">Credentials</a>
-                <a href="#experience">Experience</a>
-                <a href="#contact">Contact</a>
-                <a class="nav-cta" href="CV%20de%20Ivan%20Raczkowski%20-%20actualizado.pdf" download>Download CV <span aria-hidden="true">&darr;</span></a>
+            <div id="site-menu" data-menu>
+                <a href="#about">About</a><a href="#focus">Expertise</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+                <a class="cv" href="CV%20de%20Ivan%20Raczkowski%20-%20actualizado.pdf" download>Download CV <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M3 14v4h14v-4"/></svg></a>
             </div>
         </nav>
     </header>
-
     <main id="main-content">
-        <section class="hero" id="home" aria-labelledby="hero-title">
-            <div class="hero-topology" aria-hidden="true"></div>
-            <div class="content-grid hero-grid">
-                <div class="hero-copy">
-                    <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Security leadership · Rosario, Argentina</p>
-                    <h1 id="hero-title">Secure systems.<br><em>Clear decisions.</em><br>Resilient teams.</h1>
-                    <p class="hero-lede">I’m Ivan Raczkowski, Head of DevOps and Security Lead at Miracle Devs. I connect security governance with the cloud platforms and teams that put it into practice.</p>
-                    <div class="hero-actions">
-                        <a class="button button-primary" href="#contact">Get in touch <span aria-hidden="true">&rarr;</span></a>
-                        <a class="button button-quiet" href="#experience">Explore experience <span aria-hidden="true">&darr;</span></a>
+        <section id="home" aria-labelledby="name">
+            <div class="wrap hero" id="about">
+                <div class="art">
+                    <div class="sun"></div>
+                    <div class="portrait"><img src="img/profile-optimized.jpg" alt="Ivan Raczkowski" width="300" height="400" fetchpriority="high"></div>
+                    <div class="grain"></div>
+                    <svg class="marks" aria-hidden="true" viewBox="0 0 500 540" fill="none" stroke="currentColor">
+                        <path d="M33 82h20m-10-10v20M440 82h20m-10-10v20M440 447h20m-10-10v20M33 447h20m-10-10v20"/>
+                        <path stroke-dasharray="1 7" d="M450 153v145m-5 46v68M106 82h70M43 151v176"/>
+                        <path stroke="var(--red)" d="M443 310h21m-21 5h12M23 262h39M44 265h33"/>
+                    </svg>
+                </div>
+                <div class="identity">
+                    <p class="location"><svg width="15" height="18" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 19S2 12 2 8a7 7 0 1 1 14 0c0 4-7 11-7 11Z"/><circle cx="9" cy="8" r="2.5"/></svg>Rosario, Argentina <time id="clock"></time></p>
+                    <h1 id="name">Ivan<br>Raczkowski<span>.</span></h1>
+                    <p class="role">Head of DevOps &amp; Security Lead <span>at Miracle Devs</span></p>
+                    <p class="lede">I’ve worked in infrastructure for over 15 years, from keeping offices across South America connected to securing cloud deployments. I also teach networking in Rosario.</p>
+                    <div class="actions"><a class="primary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a><a href="#experience">View experience <span aria-hidden="true">↓</span></a></div>
+                </div>
+                <div class="base"><a class="scroll" href="#focus"><i></i>Scroll to explore</a>
+                    <div><a href="https://www.linkedin.com/in/iv%C3%A1n-raczkowski-60b31432/">LinkedIn ↗</a><a href="https://github.com/ivanrzk">GitHub ↗</a></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="focus" class="chapter">
+            <div class="wrap">
+                <p class="label">01 / Expertise</p>
+                <h2>How I work</h2>
+                <div class="split">
+                    <div class="topics">
+                        <details name="expertise" open>
+                            <summary>Network architecture</summary>
+                            <p>What happens when an ISP goes down? At NeuralSoft I designed BGP peering with providers for replicated datacenters. I also deployed OpenStack with VXLAN and automated VPN router deployments with MikroTik.</p>
+                        </details>
+                        <details name="expertise">
+                            <summary>Cloud engineering</summary>
+                            <p>On Azure and AWS, I plan for the loss of a service before it happens. I use infrastructure as code to make environments reproducible and build security checks into GitHub Actions and Azure DevOps.</p>
+                        </details>
+                        <details name="expertise">
+                            <summary>Security reviews</summary>
+                            <p>When I review an API, one question I ask is whether a valid user can read someone else’s records. I use STRIDE to map threats and the OWASP API Security Top 10 to guide the review.</p>
+                        </details>
+                        <details name="expertise">
+                            <summary>Risk and governance</summary>
+                            <p>As CISO at Miracle Devs, I maintain our information security management system under ISO/IEC 27001:2022. Part of that work is deciding which risks need attention first and how we’ll know a control is working.</p>
+                        </details>
                     </div>
-                    <p class="hero-footnote">15+ years across infrastructure, cybersecurity, and cloud operations.</p>
-                </div>
-                <div class="hero-aside">
-                    <div class="portrait-frame"><img src="img/profile-optimized.jpg" width="300" height="400" alt="Portrait of Ivan Raczkowski" fetchpriority="high"></div>
-                    <div class="portrait-caption"><span>01 / FIELD NOTES</span><span>SECURITY · SYSTEMS · PEOPLE</span></div>
-                </div>
-            </div>
-            <a class="scroll-cue" href="#about">Scroll to explore <span aria-hidden="true">&darr;</span></a>
-        </section>
-
-        <section class="section intro-section" id="about" aria-labelledby="about-title">
-            <div class="content-grid two-column">
-                <div><p class="eyebrow">01 / About</p><h2 id="about-title">Security belongs in the way we build.</h2></div>
-                <div class="section-copy"><p>My work spans network engineering, cloud security, infrastructure automation, and security governance. That range helps me connect leadership decisions to the systems people operate every day.</p><p>Today I lead DevOps and security work across Azure and AWS, with a focus on risk, resilience, and delivery practices that teams can sustain.</p><a class="inline-link" href="CV%20de%20Ivan%20Raczkowski%20-%20actualizado.pdf" download>Download full CV <span aria-hidden="true">&rarr;</span></a></div>
-            </div>
-        </section>
-
-        <section class="section tinted-section" id="focus" aria-labelledby="focus-title">
-            <div class="content-grid">
-                <div class="section-heading"><p class="eyebrow">02 / Expertise</p><h2 id="focus-title">Strategy that reaches the stack.</h2></div>
-                <div class="focus-grid">
-                    <article class="focus-item"><span class="item-number">01 / GOVERNANCE</span><h3>Security governance</h3><p>ISO/IEC 27001:2022, risk management, audit readiness, business continuity, and security by design.</p><div class="tag-row"><span>ISO 27001</span><span>NIST</span><span>MITRE ATT&amp;CK</span></div></article>
-                    <article class="focus-item"><span class="item-number">02 / DELIVERY</span><h3>Cloud &amp; DevSecOps</h3><p>Secure Azure and AWS foundations, identity, CI/CD controls, and delivery workflows that scale with the organization.</p><div class="tag-row"><span>Azure</span><span>AWS</span><span>GitHub Actions</span></div></article>
-                    <article class="focus-item"><span class="item-number">03 / OPERATIONS</span><h3>Resilient infrastructure</h3><p>Highly available platforms, infrastructure as code, enterprise networking, disaster recovery, and operational resilience.</p><div class="tag-row"><span>Terraform</span><span>Bicep</span><span>Ansible</span></div></article>
+                    <figure class="schematic" aria-hidden="true">
+                        <svg viewBox="0 0 480 310">
+                            <g class="wire">
+                                <path d="M91 152V78Q91 62 107 62H374Q390 62 390 78V152M91 152v80q0 16 16 16h267q16 0 16-16v-80M91 152h299"/>
+                                <path d="M240 62v186" stroke-dasharray="3 7"/>
+                                <path class="signal" d="M91 152V78Q91 62 107 62H374Q390 62 390 78V152M91 152v80q0 16 16 16h267q16 0 16-16v-80M91 152h299"/>
+                            </g>
+                            <g class="ports"><circle cx="91" cy="152" r="9"/><circle cx="390" cy="152" r="9"/><circle cx="240" cy="62" r="6"/><circle cx="240" cy="248" r="6"/></g>
+                            <rect x="181" y="128" width="118" height="48" rx="3"/>
+                            <g class="captions"><text x="91" y="188">Site A</text><text x="390" y="188">Site B</text><text x="240" y="34">ISP 1</text><text x="240" y="284">ISP 2</text><text x="240" y="157">BGP</text></g>
+                        </svg>
+                    </figure>
                 </div>
             </div>
         </section>
 
-        <section class="section credentials-section" id="credentials" aria-labelledby="credentials-title">
-            <div class="content-grid two-column section-intro"><div><p class="eyebrow">03 / Credentials</p><h2 id="credentials-title">A record of continued learning.</h2></div><p class="section-copy">Selected certifications and learning badges from my CV and public profile. The list includes credentials from different stages of my career.</p></div>
-            <div class="credential-list content-grid">
+        <section id="experience" class="chapter">
+            <div class="wrap">
+                <p class="label">02 / Experience</p>
+                <h2>Where I’ve worked</h2>
+                <article><time datetime="2022">2022 — Present</time><div><h3>Miracle Devs</h3><strong>Head of DevOps &amp; Security Lead</strong></div><p>I lead security and DevOps for cloud workloads on Azure and AWS. My work ranges from reviewing application threats with engineers to preparing for audits as CISO.</p></article>
+                <article><time datetime="2017">2017 — Present</time><div><h3>EducacionIT Rosario</h3><strong>Networking &amp; Infrastructure Instructor</strong></div><p>I teach networking through hands-on labs. Students troubleshoot routing on MikroTik and Cisco equipment and learn how to harden Linux servers.</p></article>
+                <article><time datetime="2016">2016 — 2021</time><div><h3>NeuralSoft</h3><strong>Infrastructure Consultant, Level 2</strong></div><p>I worked on the network between replicated datacenters and managed FortiGate firewalls, including explicit proxies for outbound server traffic.</p></article>
+                <article><time datetime="2014">2014 — 2016</time><div><h3>Neoris</h3><strong>IT &amp; Network Support</strong></div><p>I supported offices across South America. When a site lost connectivity, I traced faults across local switches and WAN routes to restore service.</p></article>
+            </div>
+        </section>
+
+        <section class="chapter" id="credentials">
+            <div class="wrap">
+                <p class="label">03 / Credentials</p>
+                <h2>Training &amp; credentials</h2>
+                <p class="record">Certifications and learning badges from across my career. <a href="https://www.credly.com/users/ivan-raczkowski/badges/credly">View Credly profile ↗</a></p>
+                <details class="credentials">
+                    <summary>All 13 records</summary>
+                    <div class="credential-list">
                 <div class="credential-row"><span class="credential-name">FortiGate 7.6 Operator</span><span>Fortinet</span></div>
                 <div class="credential-row"><span class="credential-name">NSE 3 Certified in Cybersecurity</span><span>Fortinet</span></div>
                 <div class="credential-row"><span class="credential-name">Microsoft Certified: Security, Compliance, and Identity Fundamentals</span><span>Microsoft</span></div>
@@ -111,24 +148,19 @@
                 <div class="credential-row"><span class="credential-name">Cisco CCNA Routing and Switching</span><span>Cisco</span></div>
                 <div class="credential-row"><span class="credential-name">Introduction to Cybersecurity</span><span>Cisco</span></div>
             </div>
-            <p class="source-note content-grid">Browse the available public badge records on <a class="inline-link" href="https://www.credly.com/users/ivan-raczkowski/badges/credly" target="_blank" rel="noopener noreferrer">Credly <span aria-hidden="true">&nearr;</span></a>.</p>
-        </section>
-
-        <section class="section tinted-section" id="experience" aria-labelledby="experience-title">
-            <div class="content-grid two-column section-intro"><div><p class="eyebrow">04 / Experience</p><h2 id="experience-title">A systems view of leadership.</h2></div><p class="section-copy">From networks and datacenters to security governance, cloud platforms, and the teams that operate them.</p></div>
-            <div class="timeline content-grid">
-                <article class="timeline-entry"><time datetime="2022">2022 — Present</time><div><h3>Head of DevOps and Security Lead</h3><p class="company">Miracle Devs, Inc.</p><p>Leading cybersecurity, cloud security, infrastructure, and DevSecOps initiatives across Azure and AWS. Serving as CISO for governance, ISO/IEC 27001:2022, risk, compliance, resilience, and secure delivery.</p><div class="tag-row"><span>Azure</span><span>AWS</span><span>DevSecOps</span><span>CISO</span></div></div></article>
-                <article class="timeline-entry"><time datetime="2017">2017 — Present</time><div><h3>Networking and Infrastructure Instructor</h3><p class="company">EducacionIT Rosario</p><p>Teaching practical networking, Linux administration, infrastructure, and cybersecurity through hands-on labs and real-world troubleshooting.</p><div class="tag-row"><span>CCNA</span><span>MikroTik</span><span>Training</span></div></div></article>
-                <article class="timeline-entry"><time datetime="2016">2016 — 2021</time><div><h3>Infrastructure Consultant, Level 2</h3><p class="company">NeuralSoft</p><p>Designed and operated replicated datacenter networks, BGP peering, FortiGate security, Linux environments, OpenStack private cloud, VXLAN, and MikroTik automation.</p><div class="tag-row"><span>BGP</span><span>OpenStack</span><span>FortiGate</span></div></div></article>
-                <article class="timeline-entry"><time datetime="2014">2014 — 2016</time><div><h3>IT and Network Support</h3><p class="company">Neoris</p><p>Supported South America infrastructure, routing, LAN/WAN, enterprise Wi-Fi, Linux and Windows servers, IP telephony, and technical escalations.</p><div class="tag-row"><span>Networking</span><span>Linux</span><span>Operations</span></div></div></article>
+                </details>
             </div>
         </section>
-
-        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-            <div class="content-grid contact-grid"><div><p class="eyebrow">05 / Contact</p><h2 id="contact-title">Let’s build on a stronger foundation.</h2></div><div><p class="section-copy">For security leadership, cloud resilience, DevSecOps, or infrastructure conversations, email is the fastest way to reach me.</p><a class="contact-email" href="mailto:ivan.rzk@gmail.com">ivan.rzk@gmail.com <span aria-hidden="true">&nearr;</span></a><div class="contact-links"><a href="https://www.linkedin.com/in/iv%C3%A1n-raczkowski-60b31432/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/ivanrzk" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.credly.com/users/ivan-raczkowski/badges/credly" target="_blank" rel="noopener noreferrer">Credly</a></div></div></div>
+        <section class="chapter" id="contact">
+            <div class="wrap">
+                <p class="label">04 / Contact</p>
+                <h2>Get in touch</h2>
+                <a class="email" href="mailto:ivan.rzk@gmail.com">ivan.rzk@gmail.com ↗</a>
+                <div class="social"><a href="https://www.linkedin.com/in/iv%C3%A1n-raczkowski-60b31432/">LinkedIn ↗</a><a href="https://github.com/ivanrzk">GitHub ↗</a></div>
+            </div>
         </section>
     </main>
-    <footer class="site-footer"><span>© 2026 Ivan Raczkowski</span><span>Security · DevOps · Resilience</span><button class="back-top" type="button" data-back-top aria-label="Back to top">&uarr;</button></footer>
-    <script src="js/modern.js?v=20260928" defer></script>
+    <footer class="wrap"><span>© 2026 Ivan Raczkowski</span><a href="#home">Back to top ↑</a></footer>
+    <script src="js/modern.js?v=portrait1" defer></script>
 </body>
 </html>

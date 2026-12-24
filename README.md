@@ -6,9 +6,9 @@ Static personal website for Ivan Raczkowski, focused on security leadership, Dev
 
 - `index.html` — single-page website, metadata, and content.
 - `css/modern.css` — visual system and responsive layout.
-- `js/modern.js` — mobile navigation, header state, and back-to-top control.
+- `js/modern.js` — navigation, Rosario local time and interactive diagrams.
 - `img/profile-optimized.jpg` — portrait.
-- `img/hero-topology.svg` — original DevOps-inspired hero artwork.
+- `img/grain.svg` — subtle portrait texture. Fonts and OFL licenses are in `fonts/`.
 - `cv.html` and `css/cv.css` — printable CV.
 - `CV de Ivan Raczkowski - actualizado.pdf` — downloadable CV linked from the site.
 - `.github/agents/`, `.github/skills/`, and `.github/prompts/` — reusable website and public-profile review guidance.
@@ -17,7 +17,7 @@ No build step or JavaScript framework is required. Serve the repository with any
 
 ## Design and content
 
-The visual system uses navy, cobalt, and ice blue with pale blue-gray content surfaces. The hero artwork is a local SVG showing a stylized source-to-observe delivery flow. It adds no external request or image license dependency.
+This local proposal uses a black canvas, a red portrait backdrop and locally hosted type. Open `index.html` directly. Run `node --check js/modern.js` and `git diff --check` before sharing. The diagrams are conceptual illustrations, independent of any live network.
 
 The site keeps older credentials in the public list without expiry labels or dates, as requested by the owner. The heading describes the list as a career record; it does not claim that every item is current. Source status remains in `docs/CONTENT-SOURCES.md` and `ADDENDUM.md`. Individual credential links are omitted because their exact URLs have not been confirmed; the Credly wallet is linked once.
 
