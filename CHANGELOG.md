@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- Render link arrows with inline SVG so iOS displays them in the link color without emoji styling.
+
 - Remove the motion toggle while preserving automatic reading, offscreen suspension and system motion preferences.
 
 ### Publication candidate

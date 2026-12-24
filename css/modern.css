@@ -42,11 +42,12 @@ h1 em{font:italic 1.1em/1 Georgia,"Times New Roman",serif;letter-spacing:-.045em
 .lede{color:#bcbbbd;max-width:49ch;margin-top:12px;font-size:clamp(16px,1.24vw,18px);line-height:1.65}
 .actions{gap:30px;margin-top:32px;font-weight:700;font-size:14px}
 .actions a{gap:12px;min-height:48px}
-.actions span{font-size:20px;line-height:1;font-family:Arial,sans-serif;transition:transform .2s}
-.actions a:hover span{transform:translateY(3px)}
+.link-arrow{vertical-align:-.14em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.actions .link-arrow{font-size:1.15em;transition:transform .2s}
+.actions a:hover .link-arrow{transform:translateY(3px)}
 .actions .primary{background:var(--fg);color:var(--bg);padding:0 21px;gap:22px;transition:background .2s}
 .actions .primary:hover{background:var(--mint)}
-.actions .primary:hover span{transform:translate(2px,-2px)}
+.actions .primary:hover .link-arrow{transform:translate(2px,-2px)}
 .base{justify-content:flex-end;position:absolute;bottom:0;width:100%;border-top:1px solid var(--line);height:71px;color:#c0bfc1;letter-spacing:.04em}
 .base div,.social{gap:28px}
 .art{position:absolute;right:4%;top:calc(50% - 28px);width:33%;max-width:386px;aspect-ratio:4/5;transform:translateY(-50%);pointer-events:none;z-index:-1}
