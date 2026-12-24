@@ -81,3 +81,8 @@ Keep this proposal separate from production until editorial approval. The printa
 The job descriptions and lead sentence come from the main site. The platform work and ISO 27001 responsibilities come from the local CV summary. The example pipeline illustrates a proposed design. The AI scenario reflects ISO 42001 fundamentals training and does not assert deployment of a refund agent or organizational certification.
 
 The technical references are the [OWASP DevSecOps Guideline](https://owasp.org/projects/devsecops-guideline?tab=main), [ISO 27001 guidance](https://www.iso.org/publication/PUB100484.html) and [OWASP guidance on excessive agency](https://genai.owasp.org/llm2026/llm032026-excessive-agency/). The portfolio uses no private topology or telemetry.
+
+
+## Guided reading and search
+
+Only the monogram and 1200 × 630 social artwork were reused from the alternate design. The visible profile text, original portrait and downloadable resume are unchanged. The Person record describes the existing public role at Miracle Devs. Credentials are intentionally omitted from structured claims. The preview remains local.

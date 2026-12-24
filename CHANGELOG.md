@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Guided reading and discovery
+
+- Added the IR favicon, large social preview, canonical CV URL, sitemap and profile metadata.
+- Open expertise and training disclosures during reading. Keep manual choices and original typography.
+- Follow the current topic with its diagram on larger screens and keep the mobile examples inline.
+
 ### Hero typography
 
 - Restored the previous headline with italic emphasis. The name and current position now sit together beneath it.

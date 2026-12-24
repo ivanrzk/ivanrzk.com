@@ -31,3 +31,10 @@ For content edits, use the local CV summary as the primary source and public pro
 4. Record any browser or source-validation limits rather than marking them as passed.
 
 See [content sources](docs/CONTENT-SOURCES.md), [UX/UI checklist](docs/UX-UI-CHECKLIST.md), and [decisions](docs/DECISIONS.md).
+
+
+## Navigation and search
+
+As the reader scrolls down, the expertise disclosures open in place. Desktop uses a sticky diagram, mobile keeps each diagram inline. Explicit choices last for the page visit. Pause motion and reduced motion disable further automatic opening. The original disclosures work without JavaScript.
+
+Serve the home page and printable CV with img/ir.svg, img/share.png, robots.txt and sitemap.xml. The sitemap lists both canonical pages. The origin robots file only advertises the sitemap. Preserve existing edge policies. After publishing, verify public responses and preview https://ivanrzk.com/ in LinkedIn Post Inspector. Local verification cannot establish a public crawler cache refresh.

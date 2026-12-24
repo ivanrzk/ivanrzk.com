@@ -186,3 +186,29 @@ footer{padding:32px 0;color:var(--muted)}
     .motion,.hops{display:none}
     *,*:before,*:after{animation:none!important;transition:none!important}
 }
+
+
+/* Keep the same layout while readers progress through the examples. */
+.topics.guided{padding:0;display:grid;grid-template-columns:47% 47%;justify-content:space-between;align-items:start}
+.reading-rail{position:sticky;top:clamp(96px,15vh,160px)}
+.reading-rail .schematic{position:static;width:100%}
+.reading-column details .schematic{display:none}
+@media(max-width:1040px){
+    .topics.guided{grid-template-columns:50% 47%}
+}
+@media(max-width:740px){
+    .topics.guided{display:block}
+    .reading-column details .schematic{display:block}
+    .reading-rail{display:none}
+}
+@media(prefers-reduced-motion:no-preference){
+    .reading-column details[open]>p,.guided .schematic,.credentials[open] .credential-row{
+        animation:read-in .38s ease-out backwards;
+    }
+    .credential-row:nth-child(2){animation-delay:45ms}
+    .credential-row:nth-child(3){animation-delay:90ms}
+    .credential-row:nth-child(n+4){animation-delay:135ms}
+}
+@keyframes read-in{from{opacity:.35;transform:translateY(7px)}}
+body:has(#home.paused) :is(.guided,.credentials) *,
+body:has(#home.paused) .schematic li:after{animation:none!important}
