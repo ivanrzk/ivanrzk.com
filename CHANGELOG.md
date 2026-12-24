@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Hero typography
+
+- Restored the previous headline with italic emphasis. The name and current position now sit together beneath it.
+
 ### Security and governance revision
 
 - Restored the current-role introduction and original position descriptions.

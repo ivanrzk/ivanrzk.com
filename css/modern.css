@@ -8,7 +8,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:500 16px/1.6 Manrope,Ari
 button,a{color:inherit;font:inherit;cursor:pointer}
 a{text-decoration:none;transition:color .2s}
 a:hover,summary:hover,summary:after,.location svg{color:var(--mint)}
-.label,.brand svg,h1 span{color:var(--red)}
+.label,.brand svg{color:var(--red)}
 :focus-visible{outline:2px solid var(--mint);outline-offset:5px}
 ::selection{background:#28534d;color:white}
 h1,h2,h3,p,figure{margin:0}
@@ -33,9 +33,11 @@ nav{height:80px}
 .location,.label{text-transform:uppercase}
 .location{gap:10px;color:#dad9d6}
 .location time:not(:empty){border-left:1px solid #ffffff4d;padding-left:14px;margin-left:4px;color:var(--muted)}
-h1,h2{font:400 min(9.85vw,146px)/1.01 Anton,Impact,sans-serif;letter-spacing:-.017em;text-transform:uppercase}
-h1{margin:32px 0 29px}
-.role{font-size:clamp(18px,1.55vw,23px);font-weight:750;letter-spacing:-.03em}
+h2{font:400 min(5.5vw,80px)/1.09 Anton,Impact,sans-serif;letter-spacing:-.017em;text-transform:uppercase}
+h1{margin:30px 0 34px;font-size:min(6.25vw,94px);font-weight:800;line-height:1.08;letter-spacing:-.065em}
+h1 em{font:italic 1.1em/1 Georgia,"Times New Roman",serif;letter-spacing:-.045em;color:var(--mint)}
+.author{font-size:clamp(21px,1.7vw,26px);font-weight:750;line-height:1.3;letter-spacing:-.035em}
+.role{font-size:clamp(15px,1.25vw,19px);font-weight:600;letter-spacing:-.015em;margin-top:3px;color:#c7d1da}
 .role span{white-space:nowrap;font-weight:500;color:#bfbec0}
 .lede{color:#bcbbbd;max-width:49ch;margin-top:12px;font-size:clamp(16px,1.24vw,18px);line-height:1.65}
 .actions{gap:30px;margin-top:32px;font-weight:700;font-size:14px}
@@ -131,7 +133,6 @@ footer{padding:32px 0;color:var(--muted)}
     #site-menu a{display:flex;padding:14px 0;font-size:17px}
     #site-menu .cv{margin-top:12px;padding-inline:16px;width:fit-content}
     .hero{min-height:clamp(650px,80svh,800px)}
-    .role span{display:block}
     .lede{max-width:90%}
     .topics{padding-right:50%;min-height:560px}
     article{grid-template-columns:22% 1fr;row-gap:12px}
@@ -139,17 +140,21 @@ footer{padding:32px 0;color:var(--muted)}
 }
 @media(max-width:740px){
     :root{--gutter:6vw}
-    .hero{min-height:0;padding:28px 0 0;display:grid;grid-template-columns:100%;align-items:start}
+    .hero{min-height:0;padding:28px 0 0;display:grid;grid-template-columns:1fr 28%;align-items:start}
+    .hero>*:not(.art),.identity>*{grid-column:1/-1}
     .identity{display:contents}
     .location{grid-row:1;font-size:10px}
-    .art{grid-row:2;grid-column:1;position:relative;top:auto;right:auto;justify-self:end;transform:none;width:54%;margin:6% 0 0 0}
+    .art{grid-row:3/5;grid-column:2;position:relative;top:auto;right:auto;justify-self:end;align-self:center;transform:none;width:100%;max-width:134px;margin:0}
     .portrait{padding:4px;border-radius:9px}
     .art:before,.art:after{width:15px;height:15px}
     .art:before{border-radius:9px 0 0 0}
     .art:after{border-radius:0 0 9px 0}
-    h1{grid-row:2;grid-column:1;align-self:end;font-size:16.2vw;margin:0 0 calc(-1.02em - 10px);padding-top:8px;text-shadow:0 3px 18px #0005}
-    .role{margin-top:calc(16.6vw + 29px);line-height:1.4;font-size:18px}
-    .role span{display:inline}
+    h1{grid-row:2;font-size:10.65vw;margin:26px 0 30px}
+    .identity .author,.identity .role{grid-column:1;padding-right:10px}
+    .author{grid-row:3;align-self:end;font-size:clamp(20px,5.5vw,30px)}
+    .role{grid-row:4;text-wrap:balance;line-height:1.5;font-size:clamp(14px,3.65vw,18px)}
+    .role span{display:block}
+    .identity .lede{margin-top:20px}
     .lede{max-width:100%;font-size:15px}
     .actions{margin:23px 0 32px;gap:20px;font-size:13px}
     .actions a,.actions .primary{gap:8px}
