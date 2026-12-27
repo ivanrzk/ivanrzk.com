@@ -217,3 +217,8 @@ footer{padding:32px 0;color:var(--muted)}
 @media(max-width:1150px){#site-menu{gap:15px}}
 @media(max-width:850px){.stories{grid-template-columns:1fr;gap:24px}}
 @media(max-width:400px){.actions{flex-wrap:wrap;gap:14px}}
+.art{aspect-ratio:1}
+.art:after,.art:before{display:none}
+.portrait{border-radius:50%;overflow:hidden;padding:0;border:0;background:#030303;box-shadow:0 0 0 clamp(1.5px,.24vw,3px) var(--mint);inset:3.85%}
+.art{border-radius:50%;background:#080a0d;box-shadow:0 0 0 1px #60e8b34d}
+.portrait img{border-radius:0;object-position:center 31.5%;transform:none;filter:none}
