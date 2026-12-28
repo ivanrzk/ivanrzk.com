@@ -20,11 +20,13 @@ Credly badge states must not be flattened into a generic claim that every creden
 
 ## LinkedIn Status
 
-The public profile URL is available in the CV. No authenticated profile data has been copied. Exact headline, dates, current certifications, profile photo, and public links remain pending owner confirmation.
+The public profile URL is available in the CV. No authenticated profile data has been copied. Exact headline, dates, current certifications and public links remain pending owner confirmation.
 
 ## Asset Status
 
-The current HTML references profile and hero images that are not present in the repository. Use an owner-supplied image or a source with explicit licensing before adding visual assets.
+On 2026-12-27 the owner supplied the original portrait for the home page. The two JPEGs retain the full frame and natural colors without EXIF data. The browser crops the image at center 31.5% inside the double mint ring. Keep the source file private.
+
+The 404 px version covers a 124 CSS pixel mobile portrait at 3× density. The 1080 px version covers the largest desktop portrait at 3× and supplies the Person image. The separate social card uses typography and network artwork.
 
 ## Maintenance Rule
 
@@ -42,7 +44,7 @@ A dedicated Copilot agent and prompt now use the integrated visible Playwright b
 
 The authorized visible profile showed the public headline `Head of DevOps & Security Lead at Miracle Devs, Inc`, location `Rosario, Santa Fe, Argentina`, affiliation with Miracle Devs, Inc, and Universidad Nacional de Rosario. The public About section confirms more than 15 years in infrastructure, cybersecurity, cloud platforms, IT operations, Azure, AWS, enterprise networking, Terraform, Bicep, Ansible, Entra ID, Microsoft 365, Intune, Defender XDR, Sentinel, Purview, ISO/IEC 27001:2022, risk management, disaster recovery, business continuity, GitHub Actions, and Azure DevOps.
 
-The LinkedIn profile included `Web Filtering with OpenDNS`, associated with NeuralSoft SRL. That item remains source context but is intentionally excluded from the public website to keep the page focused. Public profile analytics, connections, follower counts, and other private-to-owner information were deliberately excluded.
+The LinkedIn profile included `Web Filtering with OpenDNS`, associated with NeuralSoft SRL. The timeline now links to the 2018 talk. Public profile analytics, connections, follower counts, and other private-to-owner information were deliberately excluded.
 
 ## 2026-09-02 Website Implementation
 
@@ -78,7 +80,7 @@ Keep this proposal separate from production until editorial approval. The printa
 
 ## Security and governance revision
 
-The job descriptions and lead sentence come from the main site. The platform work and ISO 27001 responsibilities come from the local CV summary. The example pipeline illustrates a proposed design. The AI scenario reflects ISO 42001 fundamentals training and does not assert deployment of a refund agent or organizational certification.
+The job descriptions and lead sentence come from the main site. The platform work and ISO 27001 responsibilities come from the local CV summary. AI governance and post-quantum readiness are current areas of focus per the owner. ISO 42001 remains a training credential.
 
 The technical references are the [OWASP DevSecOps Guideline](https://owasp.org/projects/devsecops-guideline?tab=main), [ISO 27001 guidance](https://www.iso.org/publication/PUB100484.html) and [OWASP guidance on excessive agency](https://genai.owasp.org/llm2026/llm032026-excessive-agency/). The portfolio uses no private topology or telemetry.
 
@@ -95,4 +97,10 @@ The public archive contains the two pages, selected CSS and JavaScript, fonts an
 
 ## Profile source notes
 
-The owner’s LinkedIn export supplies the Cetcom role, 2021 Miracle Devs start, 2022 leadership transition and 2026 teaching end year. Confirm the teaching date before publishing. University attendance is listed as studies. The MikroTik Argentina 2018 agenda confirms the talk. Local Chromium checks covered five widths and reduced motion. Live deployment, crawler caches and external account links were not tested.
+The owner prioritized MikroTik network automation and OpenStack implementation over BGP in the career story. LinkedIn supports the provisioning, private cloud and VXLAN work. The revised diagrams focus on software delivery, governance and migration planning. No customer details, implementation scripts, deployment counts or time savings are claimed.
+
+On 2026-12-27 the owner chose an English-only site. The About, Experience and credential sections shown by the owner in LinkedIn informed the six expertise topics. The diagrams explain general concepts separately from the career narrative. LinkedIn lists September 2026 as the end of teaching at EducacionIT. Owner confirmation remains pending.
+
+The owner’s LinkedIn export supplies the Cetcom role, 2021 Miracle Devs start, 2022 leadership transition and 2026 teaching end year. University attendance is listed as studies. The owner confirmed that the 2018 OpenDNS talk was part of the NeuralSoft role. The timeline uses years for each position.
+
+Checks for the English revision covered the timeline, diagram selection in a simulated scroll, internal anchors, menu behavior, the PDF download and sitemap. Both PDF pages were rendered and reviewed. The earlier Chromium checks predate this revision. Browser layout, live deployment and crawler caches remain unverified for this version.

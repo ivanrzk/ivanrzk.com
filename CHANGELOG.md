@@ -4,6 +4,29 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### DevOps and information security leadership
+
+- Align the website, structured data, printable CV and download with the owner’s Head of DevOps and Information Security Manager title.
+- Emphasize the transition from network automation to DevOps, DevSecOps and ISO 27001 governance. Cover AI oversight and post-quantum readiness as current areas of focus.
+
+### 2026-12-27 · Editorial review
+
+- Give each role its own timeline entry, with dates in years and teaching shown alongside the technical roles.
+- Link the 2018 MikroTik User Meeting talk on OpenDNS under NeuralSoft.
+- Distinguish joining Miracle Devs, taking the DevOps lead and the current combined role.
+
+### 2026-12-27 · English profile
+
+- Remove the Spanish home page, alternate language links, menu translations and sitemap entry.
+- Pair each of the six “How I work” topics with a diagram, from infrastructure as code and CI/CD through AI governance and cryptographic risk assessment.
+
+### 2026-12-27 · Profile portrait
+
+- Use the owner's photo with two responsive JPEG sizes and the existing circular frame.
+- Update the Person image and public archive list. Keep the social card unchanged.
+
+### Navigation and motion
+
 - Render link arrows with inline SVG so iOS displays them in the link color without emoji styling.
 
 - Remove the motion toggle while preserving automatic reading, offscreen suspension and system motion preferences.
