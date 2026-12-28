@@ -37,7 +37,7 @@ See [content sources](docs/CONTENT-SOURCES.md), [UX/UI checklist](docs/UX-UI-CHE
 
 ## Navigation and search
 
-As the reader scrolls down, the expertise disclosures open in place. Desktop uses a sticky diagram, mobile keeps each diagram inline. Explicit choices last for the page visit. The system setting for reduced motion disables automatic opening. The original disclosures work without JavaScript.
+As the reader scrolls down, the page checks all crossed topic headings before expanding them. Desktop uses a sticky diagram, mobile keeps each diagram inline. At 740px and below, the Credentials link navigates to the closed list and the reader can open it manually. Explicit choices last for the page visit. The system setting for reduced motion disables automatic opening. The original disclosures work without JavaScript.
 
 Serve the home page and printable CV with img/ir.svg, img/share.png, robots.txt and sitemap.xml. The sitemap lists both canonical pages. The origin robots file only advertises the sitemap. Preserve existing edge policies. After publishing, verify public responses and preview https://ivanrzk.com/ in LinkedIn Post Inspector. Local verification cannot establish a public crawler cache refresh.
 

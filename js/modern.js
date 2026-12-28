@@ -99,28 +99,32 @@
         } else rail.replaceChildren();
     }
 
+    function canRevealTraining() {
+        return !compact.matches && !reduced.matches && !touched.has(training);
+    }
+
     function readPage() {
         frame = 0;
         const top = header.getBoundingClientRect().bottom;
         const space = innerHeight - top;
-        const line = top + space * .68;
+        const line = top + space * .82;
         const focus = top + space * .34;
-        const movingDown = scrollY >= previousY;
-        // A full-page scroll may carry a heading past the trigger in one frame.
-        // Only reveal content if its heading is still in the reading area.
-        const revealFrom = top - 25;
+        const delta = scrollY - previousY;
         previousY = scrollY;
-        const manual = reduced.matches;
         const bounds = group.getBoundingClientRect();
+        // Measure before opening. One fast scroll can cross several headings
+        // and expanding the first one would move the others out of range.
+        if (!reduced.matches && !destination && delta >= 0 &&
+            bounds.top <= line && bounds.bottom + delta > top) {
+            const pending = topics.filter(card => !card.open && !touched.has(card) &&
+                card.getBoundingClientRect().top <= line);
+            for (const card of pending) card.open = true;
+        }
         if (bounds.bottom <= top || bounds.top >= innerHeight) pinned = null;
         if (bounds.bottom > top && bounds.top < innerHeight) {
             let current;
             for (const card of topics) {
                 const box = card.getBoundingClientRect();
-                if (!card.open && !manual && !destination && movingDown &&
-                    !touched.has(card) && box.top >= revealFrom && box.top <= line) {
-                    card.open = true;
-                }
                 if (card.open && (!current || box.top <= focus)) current = card;
             }
             if (pinned) {
@@ -131,8 +135,8 @@
         }
         const y = training.getBoundingClientRect().top;
         if (y > innerHeight && destination !== '#contact') bypassTraining = false;
-        if (!manual && !destination && !bypassTraining && !training.open && !touched.has(training) &&
-            y >= revealFrom && y <= top + space * .82) training.open = true;
+        if (!destination && !bypassTraining && !training.open && canRevealTraining() &&
+            y >= top - 25 && y <= line) training.open = true;
     }
 
     function schedule() {
@@ -158,7 +162,7 @@
         destination = hash;
         if (hash === '#contact') bypassTraining = true;
         if (hash === '#credentials') bypassTraining = false;
-        if (hash === '#credentials' && !touched.has(training) && !reduced.matches) training.open = true;
+        if (hash === '#credentials' && canRevealTraining()) training.open = true;
         clearTimeout(finishTimer);
         finishTimer = setTimeout(finishJump, 900);
     }
@@ -176,6 +180,10 @@
         schedule();
     }, { passive: true });
     window.addEventListener('resize', schedule);
+    compact.addEventListener('change', () => {
+        if (compact.matches && !touched.has(training)) training.open = false;
+        schedule();
+    });
     window.addEventListener('pageshow', schedule);
     reduced.addEventListener('change', schedule);
     window.addEventListener('hashchange', () => jumpTo(location.hash));

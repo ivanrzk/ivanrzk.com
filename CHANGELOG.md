@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Mobile layout and scrolling
+
+- Increase the portrait size on screens up to 740px wide.
+- Check crossed topic headings together so fast scrolling can reveal several topics at once.
+- Keep credentials closed on mobile until the reader opens them, including after following the Credentials link.
+
 ### DevOps and information security leadership
 
 - Align the website, structured data, printable CV and download with the owner’s Head of DevOps and Information Security Manager title.

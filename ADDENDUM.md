@@ -26,7 +26,7 @@ The public profile URL is available in the CV. No authenticated profile data has
 
 On 2026-12-27 the owner supplied the original portrait for the home page. The two JPEGs retain the full frame and natural colors without EXIF data. The browser crops the image at center 31.5% inside the double mint ring. Keep the source file private.
 
-The 404 px version covers a 124 CSS pixel mobile portrait at 3× density. The 1080 px version covers the largest desktop portrait at 3× and supplies the Person image. The separate social card uses typography and network artwork.
+On mobile, the portrait column takes 33% of the available width up to 156 CSS pixels. The visible image is capped at 144 CSS pixels within the rings. The browser selects between 404 px and 1080 px JPEGs based on size and display density. The separate social card uses typography and network artwork.
 
 ## Maintenance Rule
 
